@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.2](https://github.com/UnstoppableMango/renovate-config/compare/v1.1.1...v1.1.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **gomod2nix:** rewrite import paths on Go majors ([#81](https://github.com/UnstoppableMango/renovate-config/issues/81)) ([0bc1a27](https://github.com/UnstoppableMango/renovate-config/commit/0bc1a273eb975439e2c4fb6065048df761ca0f2c)), closes [#80](https://github.com/UnstoppableMango/renovate-config/issues/80)
+
+
+### Continuous Integration
+
+* bump unmango/ci to 755d205 ([#77](https://github.com/UnstoppableMango/renovate-config/issues/77)) ([5fda0ef](https://github.com/UnstoppableMango/renovate-config/commit/5fda0ef5890f4b7cdc404b487b93b8247f42d5be))
+* drop Lint, which repeats checks.treefmt ([#75](https://github.com/UnstoppableMango/renovate-config/issues/75)) ([3eb5f4e](https://github.com/UnstoppableMango/renovate-config/commit/3eb5f4ef6e91f6fe45fc5e7f2e0681a2a673609f)), closes [#68](https://github.com/UnstoppableMango/renovate-config/issues/68)
+
 ## [1.1.1](https://github.com/UnstoppableMango/renovate-config/compare/v1.1.0...v1.1.1) (2026-11-28)
 
 
